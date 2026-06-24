@@ -18,8 +18,8 @@
     "react-native-haptic-feedback": "^1.10.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.11.4",
-    "@babel/runtime": "^7.11.2"
+    "@babel/core": "^7.29.6",
+    "@babel/runtime": "^8.0.0"
   },
   "peerDependencies": {
     "react": "*",
